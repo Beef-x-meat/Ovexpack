@@ -197,7 +197,7 @@ const galleryImagesBySlug = {
     '/images/plastikbecher-individual-new-350ml.png',
     '/images/plastikbecher-individual-new-400ml.png',
     '/images/plastikbecher-individual-new-550ml.png',
-    '/images/plastikbecher-individual-new-700ml.png',
+    '/images/plastikbecher-individual-700ml.png',
     '/images/plastikbecher-individual-new-mit-standarddeckel.png',
     '/images/plastikbecher-individual-new-mit-smoothiedeckel.png',
     '/images/plastikbecher-individual-new-mit-sip.png'
@@ -589,7 +589,7 @@ export default function ProductDetailPage({ product }) {
       if (normalizedSize.includes('400')) return '/images/plastikbecher-individual-new-400ml.png';
       if (normalizedSize.includes('470')) return '/images/plastikbecher-individual-new-470ml.png';
       if (normalizedSize.includes('550')) return '/images/plastikbecher-individual-new-550ml.png';
-      if (normalizedSize.includes('700')) return '/images/plastikbecher-individual-new-700ml.png';
+      if (normalizedSize.includes('700')) return '/images/plastikbecher-individual-700ml.png';
       return '/images/plastikbecher-individual-new-470ml.png';
     }
     if (product.category === 'Plastikbecher') {
